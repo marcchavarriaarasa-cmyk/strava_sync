@@ -1,4 +1,19 @@
-Los cambios en <!-- ID: 21330795931 -->
+Los cambios en <!-- ID: 21433919456 -->
+El 22/12/2026 realicé una Run de 5.4km en 33 minutos con 28m de desnivel. Mi ritmo medio fue de 6:08 min/km. Sensación: Moderado (4/10).
+
+Desglose por Km:
+- Km 1: 5:56/km, -7m
+- Km 2: 5:47/km, -2m
+- Km 3: 6:01/km, -0m
+- Km 4: 6:38/km, +20m
+- Km 5: 6:01/km, -3m
+- Km 6: 6:12/km, -7m
+
+Zonas de Ritmo:
+- Z1 (0-2.822): 20m 52s (65%)
+- Z2 (2.822-3.279): 11m 26s (35%)
+
+<!-- ID: 21330795931 -->
 El 13/12/2026 realicé una Run de 21.5km en 1h 57min con 24m de desnivel. Mi ritmo medio fue de 5:29 min/km. Frecuencia cardíaca media: 163 ppm. Sensación: Duro (8/10).
 
 Desglose por Km:
